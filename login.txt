@@ -1,0 +1,21 @@
+1.0	User Account and Access Management
+1.1	Registration
+1.1.1	Taking university ID and name
+1.1.2	Taking email address
+1.1.3	Taking password
+1.1.4	Submit button
+1.2	Login
+1.2.1	Taking user ID
+1.2.2	Taking password
+1.2.3	Submit button
+1.2.4	Role-based dashboard
+1.3	Password reset
+1.3.1	Taking registered email
+1.3.2	Sending reset link
+1.3.3	Setting new password
+1.4	Profile management
+1.5	Logout
+1.6	User account management (Administrator)
+1.6.1	Adding user
+1.6.2	Activating / deactivating user
+1.6.3	Assigning role
