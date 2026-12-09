@@ -18,4 +18,4 @@
 1.6	User account management (Administrator)
 1.6.1	Adding user
 1.6.2	Activating / deactivating user
-1.6.3	Assigning role
+1.6.3	Assigning role   Date: 10 December 2026
