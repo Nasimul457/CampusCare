@@ -1,0 +1,7 @@
+5.0 Dashboard and Reports
+5.1 Dashboard summary (Administrator) US-24
+5.1.1 Showing total maintenance requests by status
+5.1.2 Showing total lost, found and claimed items
+5.2 Generate reports (Administrator) US-24
+5.2.1 Selecting date, status and category filters
+5.2.2 Displaying report
